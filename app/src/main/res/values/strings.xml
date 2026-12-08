@@ -1,3 +1,76 @@
 <resources>
     <string name="app_name">TernakKU</string>
+    <string name="login_title">Masuk</string>
+    <string name="register_title">Daftar Akun</string>
+    <string name="home_title">Katalog Ternak</string>
+    <string name="entry_hewan_title">Tambah Ternak</string>
+    <string name="detail_hewan_title">Detail Ternak</string>
+    <string name="edit_hewan_title">Edit Ternak</string>
+
+    <!-- Umum & Aksi -->
+    <string name="cd_back">Kembali</string>
+    <string name="btn_simpan">Simpan</string>
+    <string name="btn_perbarui">Perbarui</string>
+    <string name="btn_coba_lagi">Coba Lagi</string>
+    <string name="btn_batal">Batal</string>
+    <string name="btn_hapus">Hapus</string>
+    <string name="btn_pilih">Pilih</string>
+    <string name="btn_keluar">Keluar</string>
+    <string name="btn_hapus_data">Hapus Data</string>
+    <string name="status_menghapus">Menghapus…</string>
+    <string name="sesi_berakhir">Sesi berakhir, silakan login kembali</string>
+
+    <!-- Auth (Login & Register) -->
+    <string name="login_subtitle">Masuk untuk mengelola katalog ternak</string>
+    <string name="label_email">Email</string>
+    <string name="label_password">Password</string>
+    <string name="label_username">Username</string>
+    <string name="btn_masuk">Masuk</string>
+    <string name="btn_daftar">Daftar</string>
+    <string name="link_ke_register">Belum punya akun? Daftar</string>
+    <string name="link_ke_login">Sudah punya akun? Masuk</string>
+    <string name="hint_username">Minimal 3 karakter, tanpa spasi</string>
+    <string name="hint_password">Minimal 8 karakter</string>
+    <string name="cd_tampilkan_password">Tampilkan password</string>
+    <string name="cd_sembunyikan_password">Sembunyikan password</string>
+    <string name="register_berhasil_default">Registrasi berhasil, silakan login</string>
+
+    <!-- Home & Filter & Logout -->
+    <string name="halo_user">Halo, %1$s</string>
+    <string name="placeholder_cari_hewan">Cari nama atau jenis hewan…</string>
+    <string name="cd_hapus_pencarian">Hapus pencarian</string>
+    <string name="cd_muat_ulang">Muat ulang</string>
+    <string name="cd_logout">Logout</string>
+    <string name="cd_tambah_hewan">Tambah Hewan</string>
+    <string name="filter_semua">Semua</string>
+    <string name="filter_tersedia">Tersedia</string>
+    <string name="filter_terjual">Terjual</string>
+    <string name="status_tersedia">Tersedia</string>
+    <string name="status_terjual">Terjual</string>
+    <string name="empty_hewan">Belum ada data hewan ternak.</string>
+    <string name="format_jenis">Jenis: %1$s</string>
+    <string name="format_tanggal_lahir">Tanggal Lahir: %1$s</string>
+    <string name="dialog_logout_title">Konfirmasi Logout</string>
+    <string name="dialog_logout_message">Apakah Anda yakin ingin keluar dari akun ini?</string>
+
+    <!-- Detail & Delete -->
+    <string name="cd_edit_hewan">Edit Hewan</string>
+    <string name="dialog_hapus_title">Hapus Data Hewan</string>
+    <string name="dialog_hapus_message">Apakah Anda yakin ingin menghapus data hewan ini?</string>
+    <string name="label_nama_hewan">Nama Hewan</string>
+    <string name="label_jenis">Jenis</string>
+    <string name="label_tanggal_lahir">Tanggal Lahir</string>
+    <string name="label_harga">Harga</string>
+    <string name="label_status">Status</string>
+    <string name="dash_empty">-</string>
+    <string name="error_muat_hewan">Gagal memuat data hewan</string>
+
+    <!-- Form Entry & Edit -->
+    <string name="field_nama_hewan">Nama Hewan *</string>
+    <string name="field_jenis_hewan">Jenis Hewan * (mis. Sapi, Kambing)</string>
+    <string name="field_tanggal_lahir">Tanggal Lahir (YYYY-MM-DD)</string>
+    <string name="hint_tanggal_lahir">Opsional, gunakan ikon kalender atau format YYYY-MM-DD</string>
+    <string name="cd_pilih_tanggal">Pilih tanggal lahir</string>
+    <string name="field_harga">Harga (Rp) *</string>
+    <string name="label_status_hewan">Status Hewan</string>
 </resources>
